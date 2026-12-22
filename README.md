@@ -11,4 +11,4 @@ This is a static website using HTML, CSS and JavaScript. No build or package ins
 - `assets/site.js`: member directory data and navigation
 - `assets/*.webp`: supplied branding and official sponsorship imagery
 
-This repository is private ahead of launch. The existing ChatGPT Sites deployment is separate; changes here do not automatically publish to that website. Configure your preferred hosting when the site is ready to go live.
+This repository is public. To publish with GitHub Pages, open Settings → Pages and select Deploy from a branch, then main and / (root). The existing ChatGPT Sites deployment is separate; changes here do not automatically publish to that website.
